@@ -50,8 +50,8 @@ typedef struct
 #define FILEPATH    "address_book.bin"
 #define FILEPATH_BK "address_book.bin.bak"
 #else
-#define FILEPATH    "/home/jack/Apps/aerc_addressbook/address_book.bin"
-#define FILEPATH_BK "/home/jack/Apps/aerc_addressbook/address_book.bin.bak"
+#define FILEPATH    "[your_file_path.bin]"
+#define FILEPATH_BK "[your_file_path.bin.bak]"
 #endif
 
 
